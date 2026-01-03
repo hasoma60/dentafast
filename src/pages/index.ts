@@ -1,0 +1,9 @@
+export { Dashboard } from './Dashboard';
+export { Patients } from './Patients';
+export { PatientDetail } from './PatientDetail';
+export { Appointments } from './Appointments';
+export { Treatments } from './Treatments';
+export { Billing } from './Billing';
+export { Inventory } from './Inventory';
+export { Reports } from './Reports';
+export { Settings } from './Settings';
